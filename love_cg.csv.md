@@ -1,3 +1,4 @@
+```csv
 love_cg_id,love_cg_num,love_cg_order,min_gnrl_level,min_love_level,love_cg_story_num,animation_yn,mosaic_w,mosaic_h,watch_mode_animation,bg_type,back_effect,front_effect,back_effect_x,back_effect_y,front_effect_x,front_effect_y
 1,12001,1,0,10,114001,y,160,200,phase1,0,,,0,0,0,0
 2,13001,1,0,10,114001,y,160,200,phase1,0,,,0,0,0,0
@@ -1566,3 +1567,4 @@ love_cg_id,love_cg_num,love_cg_order,min_gnrl_level,min_love_level,love_cg_story
 1565,15617,1,0,10,116617,y,0,0,phase1,0,,,0,0,0,0
 1566,16617,1,0,10,116617,y,0,0,phase1,0,,,0,0,0,0
 99999,99999,0,0,0,99999,n,120,120,phase1,0,,,0,0,0,0
+```
