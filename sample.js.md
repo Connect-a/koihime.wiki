@@ -26,7 +26,7 @@
 "https://dd9p08ibbq1ax.cloudfront.net/cm/575CM/db/1093_7b/love_cg_animation_story_25.jbin"
 
 
-
+// 程昱[水着]のURLサンプル。gnrl.csvを参照。
 "https://dd9p08ibbq1ax.cloudfront.net/w/575BYE/d/gnrl_387/sd/14387.atlas"
 "https://dd9p08ibbq1ax.cloudfront.net/w/575BYE/d/gnrl_387/sd/14387.json"
 "https://dd9p08ibbq1ax.cloudfront.net/w/575BYE/d/gnrl_387/sd/Jungwook_Swim19.png"
