@@ -45,8 +45,6 @@
 "https://dd9p08ibbq1ax.cloudfront.net/cm/575CM/db/1093_7b/love_cg_animation_story_14.jbin"
 "https://dd9p08ibbq1ax.cloudfront.net/wsnd/voice_love/huu_mizugi_1001.mp3"
 
-"https://dd9p08ibbq1ax.cloudfront.net/cm/575CM/db/1093_7b/love_cg_animation_story_21.jbin"
-
 
 // 引用元: https://lb-web-f.koitenka.net/webgame1/src_min/defa.min.js?ver=2022021000
 // 魚拓：https://web.archive.org/web/*/https://lb-web-f.koitenka.net/webgame1/src_min/defa.min.js
