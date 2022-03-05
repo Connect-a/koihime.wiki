@@ -1,3 +1,4 @@
+```csv
 id,img1,img2,img3,img4,img5,img6
 1,"Mikeh","Mikeh2",,,,
 2,"Shamu",,,,,
@@ -519,3 +520,4 @@ id,img1,img2,img3,img4,img5,img6
 1002,"Yeowa","Yeowa2","Yeowa3",,,
 1003,"Dragon_Fire","Dragon_Fire2","Dragon_Fire3",,,
 1004,"Dragon_Wind","Dragon_Wind2","Dragon_Wind3",,,
+```
