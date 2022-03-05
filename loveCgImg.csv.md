@@ -1,3 +1,4 @@
+```csv
 id,cg1,cg2,cg3,cg4,cg5,cg6
 1,"Mikeh","Mikeh2","","","",""
 2,"Shamu","Shamu2","","","",""
@@ -466,3 +467,4 @@ id,cg1,cg2,cg3,cg4,cg5,cg6
 615,"Jingoong_Hero","Jingoong_Hero2","Jingoong_Hero3","","",""
 616,"Janghun_Hero","Janghun_Hero2","","","",""
 617,"Yeomong_Hero","Yeomong_Hero2","","","",""
+```
