@@ -1,3 +1,4 @@
+```csv
 id,img1,img2,img3,img4,img5,img6,img7,img8,img9,img10,img11,img12,img13,img14,img15,img16,img17,img18
 1,"Mikeh_fx_attack_cut","Mikeh_fx_attack2_cut","Mikeh_fx_skill_cut","Mikeh_fx_skill_cut2",,,,,,,,,,,,,
 2,"Shamu_fx_attack_formation","Shamu_fx_attack_hit","Shamu_fx_attack_shoot","Shamu_fx_attack2_formation","Shamu_fx_attack2_hit","Shamu_fx_skill_formation","Shamu_fx_skill_shoot","Shamu_fx_skill_shoot2",,,,,,,,,
@@ -476,3 +477,4 @@ id,img1,img2,img3,img4,img5,img6,img7,img8,img9,img10,img11,img12,img13,img14,im
 617,"Yeomong_Hero_fx_attack_formation","Yeomong_Hero_fx_attack_hit","Yeomong_Hero_fx_attack_hit2","Yeomong_Hero_fx_attack2_formation","Yeomong_Hero_fx_attack2_hit","Yeomong_Hero_fx_attack2_hit2","Yeomong_Hero_fx_skill_all_round","Yeomong_Hero_fx_skill_all_round2","Yeomong_Hero_fx_skill_all_round3","Yeomong_Hero_fx_skill_formation","Yeomong_Hero_fx_skill_formation2","Yeomong_Hero_fx_skill_formation3","Yeomong_Hero_fx_skill_shoot","Yeomong_Hero_fx_skill_shoot2",,,
 1001,"Elephant_01_fx_attack_cut","Elephant_01_fx_attack2_cut","Elephant_01_fx_skill_cut","Elephant_01_fx_skill2_cut","Elephant_01_fx_skill3_cut","Elephant_01_fx_skill3_cut2",,,,,,,,,,,
 1002,"Yeowa_fx_attack_formation","Yeowa_fx_attack_hit","Yeowa_fx_attack_shoot","Yeowa_fx_attack2_formation","Yeowa_fx_attack2_hit","Yeowa_fx_attack2_shoot","Yeowa_fx_attack3_formation","Yeowa_fx_attack3_shoot","Yeowa_fx_attack3_shoot2","Yeowa_fx_skill_cast_bottom","Yeowa_fx_skill_formation","Yeowa_fx_skill_shoot","Yeowa_fx_skill_shoot2","Yeowa_fx_skill3_cast_bottom","Yeowa_fx_skill3_formation",,
+```
